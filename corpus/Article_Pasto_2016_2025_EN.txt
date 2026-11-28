@@ -1,0 +1,497 @@
+RELATIONSHIP BETWEEN MULTIDIMENSIONAL POVERTY AND LABOR-MARKET CONDITIONS IN THE MUNICIPALITY OF PASTO, 2016–2025
+Relationship between Multidimensional Poverty and Labor Market Conditions in the Municipality of Pasto, 2016–2025
+Geovanny Andres Oliva Rodriguez¹ and Jhon Edilberto Ortiz Gaviria¹
+iD https://orcid.org/0009-0000-5984-2323      iD https://orcid.org/0009-0009-5384-4550
+¹ Economics Program, Universidad de Nariño.
+
+
+
+Abstract
+This paper examines the relationship between labor-market conditions and household multidimensional deprivations in the urban area of Pasto, Colombia, over 2016–2025. It processes 120 monthly person-file periods and 115 monthly household-file periods from the GEIH. Labor indicators use each survey frame's native working-age population definition and are checked against official publications for comparable periods; a common population aged 15 and over is additionally used for modeling. Informality is estimated separately under the 15th ICLS definition for 2016–2021 and the redesigned 17th ICLS measure for 2022–2025; the two segments are not spliced. The study-specific deprivation index follows Alkire and Foster's counting approach, using eight indicators across four dimensions and a main cutoff of k=1/3. Incidence is low at this cutoff and sensitive to k=0.25, partly because health accounts for 0.25 of the weighted score. Exploratory fractional-logit models show a positive association between household unemployment and the deprivation score; informality is also positively associated with the score in separate models for each survey frame. These are non-causal associations, and standard errors are not adjusted for the complex survey design.
+Keywords: multidimensional poverty; labor market; informality; GEIH; Pasto.
+1. Introduction
+The relationship between employment and poverty is not determined solely by whether a job is available. Job quality, income stability, social-security affiliation, and household characteristics condition the ability to convert labor activity into well-being. In urban economies with many small production units and self-employment, informality may coexist with employment while limiting access to social protection and adequate income. The literature shows that informality is heterogeneous and that informal employment does not always reflect the same process of exclusion (Maloney, 2004; Arias et al., 2007).
+Pasto is a relevant case for examining these relationships from a territorial perspective. Official DANE information allows the city’s labor market to be characterized using the GEIH, but does not provide an annual municipal series for the official Multidimensional Poverty Index (MPI). In 2024, official multidimensional poverty incidence was 18.1% in Nariño and 11.5% nationally; these departmental and national figures provide context but are not estimates for Pasto (DANE, 2025a).
+This study describes labor-market conditions and presents an exploratory measure of household deprivations in the urban area of Pasto from 2016 to 2025. Its methodological and empirical contribution integrates monthly microdata from two GEIH survey frames, documents the temporary loss of modules during the public-health emergency, and evaluates the sensitivity of a study-specific deprivation index. The analysis does not seek to identify causal effects. The survey’s urban coverage also does not allow the results to be automatically extended to the municipality’s rural area.
+2. Theoretical framework and literature review
+2.1. Labor market, informality, and welfare
+Harris and Todaro’s (1970) framework shows that participation and migration decisions depend on expected income and employment probabilities, helping explain the coexistence of urban unemployment and sectoral differences. Maloney (2004) challenges the view that informality is always a residual sector and emphasizes heterogeneity between workers who choose it and those constrained into it. Arias et al. (2007) extend this discussion to Latin America and distinguish exclusion from voluntary exit, with implications for policy design.
+From a welfare perspective, informality may be linked to poverty through income, stability, and access to contributory mechanisms. However, the relationship may operate in both directions: household constraints may push members toward informal occupations, while limited labor protection may deepen deprivations. Therefore, associations observed in repeated cross-sectional data should not be interpreted as causal without an additional identification strategy.
+2.2. Multidimensional measurement
+Alkire and Foster (2011) propose a counting-based identification method combining deprivation cutoffs for each indicator with an aggregate cutoff k. Incidence H represents the proportion of households identified as poor; intensity A is the average weighted share of deprivations among poor households; and M₀=H×A adjusts incidence by intensity. The method supports decomposition and sensitivity analysis, but its results depend on the selection of dimensions, indicators, weights, and cutoffs.
+Colombia’s official MPI has a structure and public-policy purpose defined by DANE and should not be conflated with this study’s exploratory index. The 2018 municipal census measure is a cross-sectional estimate and does not by itself produce an annual municipal series. Accordingly, the measure developed here is called a study-specific household multidimensional deprivation index, not the official MPI or an official municipal estimate.
+2.3. Empirical background
+For Colombia, Sánchez Torres, Manzano Murillo, and Maturana Cifuentes (2022) study informality and monetary and multidimensional poverty in Bogotá and its metropolitan area, including estimates and formalization simulations. Angulo, Díaz, and Pardo (2016) document the construction of the Colombian MPI in a public-policy context. Páez and Jiménez (2024) examine the labor market and poverty in Colombia. These studies inform variable selection, but their findings cannot be transferred automatically to Pasto given territorial and data-source differences.
+3. Data and methodological design
+3.1. Source, coverage, and units
+The main source is DANE’s GEIH, using monthly urban-area files for Pasto; the survey concepts and universes defined in its methodological documentation are applied (DANE, 2023). The 2016–2021 period is processed exclusively with the old frame (2005 Population and Housing Census, CNPV 2005), and 2022–2025 exclusively with the new frame (CNPV 2018). Although the new-frame files contain 2021 records, these are entirely excluded from the analytical database, indicators, and index. A total of 120 months of person-level information and 115 months with the household module were integrated. The labor-market unit of analysis is the individual; the deprivation-index unit is the household. The geographic domain is the urban area of Pasto (department 52, area 52, urban class), and therefore does not represent the municipality’s rural areas.
+The year 2020 requires separate treatment. In the files used, the household index is available for seven months (January, February, and August–December), because the household module is absent from March through July; these months are not imputed. Labor indicators were calculated for all twelve months. Consequently, the 2020 annual index average does not cover the full year and is not directly comparable with other years.
+3.2. Labor indicators
+The labor-force participation rate (LPR), employment rate (ER), and unemployment rate (UR) were calculated monthly using the expansion factors identified for each frame and the native working-age population (WAP): age 12 and over in urban areas under the old frame and age 15 and over under the new frame. The annual table retains each frame’s corresponding definition and should therefore not be read as a fully age-homogeneous series. For sensitivity checks and to construct household-level labor variables, a common series restricted to individuals aged 15 and over was also calculated for the entire period. The DANE published series splice uses CNPV 2018 projections and a WAP aged 15 and over, so it is not identical to our monthly averages calculated from the original files and expansion factors (DANE, 2022a). It is important to note that the official 2021 annual bulletin was still produced using the old frame and CNPV 2005 projections; although DANE collected data in parallel using the new frame during 2021, regular publication under the redesigned frame began in January 2022 (DANE, 2021a; DANE, 2022a). The annual results presented here are simple arithmetic averages of weighted monthly rates, not official annual estimates. External comparisons for 2016–2019 and 2021 match TGP and TO to one decimal place; for TD, the only rounding difference in those years is 2018 (8.9% in our estimate versus 9.0% DANE). Larger differences are observed in 2020 and are documented without adjusting our figures. For 2024 and 2025, rates calculated for the same calendar quarters match to one decimal place with DNP reports based on GEIH-DANE (DNP, 2024, 2025).
+3.3. Construction of the study-specific index
+The index contains eight indicators grouped into four dimensions with equal total weighting (25% each): education (illiteracy and school non-attendance), health (lack of affiliation), housing (inadequate walls and floors), and services (lack of sewerage, waste collection, and piped water). Education indicators are aggregated from individuals to the household using their keys. Individuals not eligible for school attendance are not automatically classified as deprived. The audit found no missing responses for P6160 or P6170 within their eligible age universes in the 115 months with household-module coverage; the gaps observed in March and April 2020 do not affect the index because those months lack the household module. Unknown health codes (P6090=9) are retained as unobserved; affected households and records without valid links to individuals are not recoded as non-deprived and are excluded from the complete-index calculation.
+The resulting weights are 0.125 for each education and housing indicator, 0.25 for health, and 1/12 for each public service. The main cutoff is k=1/3; k=0.25 and k=0.40 are examined for sensitivity. Each household’s weighted score c_h is calculated and classified as poor if c_h≥k. Incidence H, intensity A, and M₀ are calculated using expansion factors. For annual presentation, available monthly estimates are averaged without pooling monthly microdata as if they constituted a single independent annual sample.
+3.4. Empirical strategy and threats
+The design is quantitative, non-experimental, descriptive-correlational, and based on repeated cross-sections. Given the small number of households exceeding k=1/3 (636 of 73,947 complete observations) and k=0.40 (54), a main binary Probit is not estimated. Instead, a fractional logit is estimated on the continuous AF index score, which retains variation between zero and one, following the fractional-response approach of Papke and Wooldridge (1996). The pooled specification includes the share of unemployed individuals aged 15 and over in the household, the employed share, the logarithm of household size, the head’s age and sex, and year and month fixed effects; the normalized household expansion factor is used. As a sensitivity check, a binary Logit is estimated at k=0.25, with 8,087 positive observations. The share of informal workers in the household is also included, calculated as the number of informal employed individuals aged 15 and over divided by the total number of household members aged 15 and over. Because informality definitions change across frames, two separate fractional models are estimated: 2016–2021 using the old definition and 2022–2025 using the new definition; no spliced predictor is constructed. These models also include year and month fixed effects and controls for unemployment, employment, and household characteristics. The common labor series used in the model is restricted to individuals aged 15 and over. Available HC1 standard errors do not incorporate survey strata or clusters; therefore, p-values are not interpreted as design-based inference, and no statistical-significance claims are presented. Coefficients are treated as exploratory associations, not causal effects.
+The main threats are: (i) changes in survey frame, questionnaire, and WAP definition between the old and new periods; (ii) selection due to module availability, especially in 2020; (iii) differences between the individual and household units; (iv) potential endogeneity and reverse causality between employment and deprivations; (v) unobserved household heterogeneity; (vi) sensitivity of the index to dimensions, weights, and cutoffs; and (vii) inability to fully reproduce design-based standard errors with the available identifiers. These are mitigated by documenting coverage, using separate informality definitions, restricting model labor variables to individuals aged 15 and over, excluding incomplete index records, and reporting sensitivity results. The lack of stratum and cluster identifiers requires the models to be interpreted as exploratory.
+4. Results
+4.1. Labor market
+Using each frame’s native WAP definition, Pasto’s average monthly LPR declines from 69.32% in 2016 to 65.79% in 2021 (old frame), and stands at 66.86% in 2022 and 69.41% in 2025 (new frame). ER declines from 62.75% in 2016 to 56.87% in 2021, then records 58.86% in 2022 and 62.84% in 2025. UR reaches 17.07% in 2020 and falls to 13.55% in 2021, 11.97% in 2022, and 9.46% in 2025. DANE’s 2021 annual bulletin still refers to the old frame, making that year’s comparison consistent; the operational break for regular publication occurs from January 2022. The comparison between 2021 and 2022 therefore coincides with changes in frame, weights, and WAP definition; differences should not automatically be attributed to real economic changes. The common age-15-and-over series is retained for model covariates and is available in the reproducibility package.
+Table 1. Annual labor-market indicators for Pasto, 2016–2025
+Note: Authors’ calculations using GEIH microdata and each frame’s native WAP (old frame 2016–2021; new frame 2022–2025). These are simple averages of weighted monthly rates, not official annual figures. Annual validation reproduces DANE’s LPR and ER values to one decimal place for 2016–2019 and 2021; for UR, the only rounding discrepancy in those years is 2018 (8.9% in our estimate versus 9.0% DANE). In 2020, our estimates are about 0.8 percentage points lower for LPR and ER and 0.4 points higher for UR; the difference is retained and reported. For calendar quarters I-2024 and II-2025, ratios of weighted sums match DNP-DANE reports for Pasto to one decimal place (DANE, 2016, 2017, 2018, 2019, 2020b, 2021a; DANE, 2022a; DNP, 2024, 2025).
+
+Figure 1. Labor-rate trends in Pasto for the population aged 15 and over, with separate series by GEIH frame. The vertical line indicates the frame change in 2022; a common age universe does not eliminate the methodological break between frames. Source: authors’ calculations using GEIH microdata.
+4.1.2. Labor informality by survey frame
+Informality was estimated using two separate rules. Under the GEIH 2005 frame, the DANE criterion based on the 15th ICLS was applied: economic-unit size of up to five persons for the specified occupational positions, excluding government employees and professional self-employed workers. Under the GEIH 2018 frame, a reproducible implementation of the redesign based on the 17th ICLS was used, combining production-unit characteristics for the self-employed and job characteristics for employees. The required variables are not equivalently available in the old questionnaire; DANE therefore notes that the new measure can only be calculated from 2018-frame microdata and adopted it for regular publication from January 2022 (DANE, 2022a, 2022b, 2025b, 2025c). The new implementation follows questionnaire routing: P6430=1, 2, 3, and 8 continue through subsequent questions; P6430=4, 5, and 9 follow the self-employed or “other” flow; and P6430=6 and 7 correspond to unpaid workers, informal by definition. In particular, health and pension contributions are evaluated for positions 1, 3, and 8; category 8 is a day laborer or peon, while 6 and 7 must not be evaluated through that route. P6430=9 (“other”) is retained as informal by definition. This correction follows the categories and routing published in GEIH catalogs for 2022 and 2025 and the DANE technical-bulletin definition (DANE, 2025b, 2025c). This is a reproducible reconstruction of the procedure for the microdata used, not a DANE-certified recalculation. A frequency and classification audit by P6430 is retained (`auditoria_P6430_informalidad_v5.csv`). No single 2016–2025 series is constructed, and records from the new frame for 2021 are excluded.
+Table 2. Authors’ estimate of informal-employment share by GEIH frame
+Note: simple averages of weighted monthly rates; these are not DANE official annual rates. 2020 includes 10 classifiable months: in March and April, company-size variable P6870 is missing for employed individuals and classification coverage falls to 6.6% and 10.3%, below the 95% acceptance threshold. In 2021, eight months are classified: expansion factor FEX_C_2011 is unavailable for employed individuals from May through August. These informality limitations differ from the absence of the household module from March through July 2020. The new implementation corrected P6430 routing: contributions are evaluated for positions 1, 3, and 8; positions 6 and 7 are informal by definition. The procedure reproduces DANE rules through custom code and is not an official DANE recalculation. The reconstruction matches DANE to one decimal place in Q4-2021 (old frame and 15th ICLS), Q1-2023, Q1-2024, Q3-2025, and Q4-2025; for Q4-2016–2019 differences range from 0.0 to 0.4 percentage points. The 0.9-point difference in Q4-2020 and the 0.4-point difference between our 2022 monthly average and the local value reported in the Development Plan are retained (DANE, 2021b, 2022b, 2025b, 2026; DNP, 2024). 2020 and 2021 are partial averages, not full-year rates.
+
+Figure 2. Informality estimated separately using GEIH 2005-frame and 2018-frame criteria. The 2020 and 2021 points are partial averages. The 2021–2022 jump is not interpreted as an isolated economic change. Source: authors’ calculations.
+4.2. Multidimensional deprivations
+At k=1/3, estimated average monthly incidence ranges from 0.51% to 1.45% during 2016–2025. Intensity among households identified as poor ranges approximately from 32.50% to 39.32%. The M₀ index reaches a maximum of 0.57% during the period. Low incidence indicates that the main cutoff identifies a small group of households; it should not be interpreted as evidence that deprivations are generally absent. Sensitivity is substantial: at k=0.25, incidence ranges from 6.68% to 15.88%, confirming that identification depends strongly on the aggregate cutoff. This sensitivity also has a structural explanation in the weighting scheme: the health indicator alone accounts for 25% of the household score. A household deprived only in health therefore reaches exactly k=0.25 but does not reach the main cutoff k=1/3 unless it accumulates another deprivation. This feature of the specification explains much of the difference between the two incidence estimates and should be considered when interpreting H.
+Table 3. Annual results of the study-specific household deprivation index
+Note: study-specific household deprivation index, not the official MPI. Simple averages of weighted monthly estimates; 2020 includes seven months. Wall, floor, and service rules were checked against DANE dictionaries and urban criteria: P4010 categories 5–9, P4020=1, and negative service responses coded as 2.
+
+Figure 3. Sensitivity of incidence H to cutoff k. Source: authors’ calculations from GEIH; reproducible results.
+4.3. Sensitivity analysis and model choice
+Comparison of k=0.25, 1/3, and 0.40 shows that the cutoff substantially changes identification. Of 73,947 complete household observations, 8,087 exceed k=0.25, 636 exceed k=1/3, and 54 exceed k=0.40. The continuous score is therefore used as the main outcome. In the pooled fractional-logit model, a 10-percentage-point increase in the household share of unemployed individuals aged 15 and over is associated with an average increase of 0.260 percentage points in the AF score; the employed share has an association of −0.056 points. When household informality is included, separate frame-specific models estimate positive associations: +0.430 points in 2016–2021 (15th ICLS) and +0.443 points in 2022–2025 (17th ICLS), per 10-percentage-point increase in the share of informal workers among household members aged 15 and over. These estimates are not compared as though they came from a common definition; they describe associations within each frame. In the pooled sensitivity Logit at k=0.25, the same 10-point increase in the unemployed share is associated with an additional 1.166 percentage points in the estimated probability of exceeding that cutoff. Effect sizes are exploratory: HC1 standard errors do not correct for the complex design and do not support treating p-values as representative inference. The main binary model is not estimated at k=1/3 or k=0.40 because of the small number of events.
+Table 4. Marginal associations from the exploratory models
+Note: the main pooled model uses n=73,947 complete household-month observations and 115 months; it includes log household size, head’s age and sex, and year and month fixed effects, with the normalized household expansion factor. Labor covariates use the common age-15-and-over universe. Models incorporating informality are estimated separately: old frame, n=36,852 household-months and 63 valid months; new frame, n=34,818 household-months and 48 valid months. Both include unemployment, employment, informality, household characteristics, and year and month fixed effects. Informality definitions are not spliced. The health indicator in the index is not a direct informality variable, but it measures lack of affiliation and may be conceptually related to labor protection. HC1 standard errors do not incorporate strata or clusters; effect sizes are presented as exploratory associations without interpreting p-values as design-based inference or attributing causality.
+5. Discussion
+Results should be interpreted jointly and with attention to differences in measurement and survey frame. Incidence of the study-specific index is low at k=1/3 but increases when the cutoff is reduced to 0.25. This shows that deprivation identification is sensitive to the normative decision about the accumulation of disadvantages and does not imply that households face no welfare problems. The health weight, representing 0.25 of the total score, explains why an isolated deprivation in that dimension does not reach the main cutoff.
+In the labor analysis, household unemployment is positively associated with the continuous deprivation score, while the employed share shows a smaller negative association in the pooled model. Separate models including informality also find positive associations, but their results correspond to different definitions under the old and new GEIH frames. The frame break, months with partial coverage, and lack of adjustment for the complex survey design limit comparison and inference. Consistent with Alkire and Foster (2011), the index allows examination of the accumulation of deprivations; however, indicator and cutoff selection condition the identified profile. Findings are considered exploratory and non-causal.
+6. Conclusions
+The study characterizes the labor market in urban Pasto and constructs a study-specific multidimensional deprivation measure for 2016–2025 using monthly GEIH microdata. Labor and informality series are estimated according to the available definitions and survey frames; informality measures from the two survey designs are not spliced. Incomplete index coverage in 2020 is reported without imputation.
+The low incidence at k=1/3 and the increase in identification at k=0.25 demonstrate that the index is sensitive to its weighting structure. In exploratory models, household unemployment and informality are positively associated with the deprivation score, although effect sizes do not establish causality. The contribution is the integration of labor information, household deprivations, and exploratory estimates in a reproducible territorial analysis. Further work should deepen housing and social-protection indicators, strengthen external validation, and estimate models with inference compatible with the GEIH design when identifiers are available.
+7. Limitations
+Results should be interpreted subject to six limitations. First, the scope is the urban area of Pasto. Second, the index is study-specific and not directly comparable with the official MPI. Third, changes in the GEIH frame, questionnaire, and working-age population definition prevent all changes between 2021 and 2022 from being attributed to real economic variation. Fourth, the 2020 index covers seven months because of household-module availability. Fifth, informality definitions differ between frames and are presented separately without splicing; due to missing weights or classifiable coverage, informality models include 63 valid months in the old frame and 48 in the new one. Sixth, models lack standard errors adjusted for survey strata and clusters, so associations remain exploratory. External validation of labor and informality rates and conceptual harmonization are documented in the appendices and reproducible scripts.
+Further work should expand analyses by sex, age, education, and economic activity; compare informality measures with new DANE publication windows; explore housing and social-protection indicators from other sources; and, if design identifiers and a sufficiently large effective number of events become available, evaluate inference specifications that respect the GEIH complex design. The reconstruction of rates and informality, the choice of exploratory specifications, and their controls are documented and reproducible in this version.
+References
+Alkire, S., & Foster, J. (2011). Counting and multidimensional poverty measurement. Journal of Public Economics, 95(7–8), 476–487. https://doi.org/10.1016/j.jpubeco.2010.11.006
+Alkire, S., & Santos, M. E. (2014). Measuring acute poverty in the developing world: Robustness and scope of the Multidimensional Poverty Index. World Development, 59, 251–274. https://doi.org/10.1016/j.worlddev.2014.01.026
+Angulo, R., Díaz, Y., & Pardo, R. (2016). The Colombian Multidimensional Poverty Index: Measuring poverty in a public policy context. Social Indicators Research, 127(1), 1–38. https://doi.org/10.1007/s11205-015-0964-z
+Arias, O. S., Bosch, M., Fajnzylber, P., Maloney, W. F., Mason, A. D., Perry, G. E., & Saavedra, J. (2007). Informality: Exit and exclusion. World Bank. https://documents1.worldbank.org/curated/en/326611468163756420/pdf/400080Informal101OFFICIAL0USE0ONLY1.pdf
+Cuadros-Meñaca, A. F. (2020). Remittances, health insurance, and pension contributions: Evidence from Colombia. World Development, 127, 104766. https://doi.org/10.1016/j.worlddev.2019.104766
+Departamento Administrativo Nacional de Estadística [DANE]. (2016). Mercado laboral: diciembre y año 2016. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/bol_empleo_dic_16.pdf
+DANE. (2017). Mercado laboral: diciembre y año 2017. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/bol_empleo_dic_17.pdf
+DANE. (2018). Mercado laboral: diciembre y año 2018. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/bol_empleo_dic_18.pdf
+DANE. (2019). Mercado laboral: diciembre y año 2019. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/bol_empleo_dic_19.pdf
+DANE. (2020). Mercado laboral: diciembre y año 2020. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/bol_empleo_dic_20.pdf
+DANE. (2021a). Mercado laboral: diciembre y año 2021. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/bol_empleo_dic_21.pdf
+DANE. (2021b). Ocupación informal: octubre–diciembre de 2021. Boletín técnico GEIH. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech_informalidad/bol_geih_informalidad_oct21_dic21.pdf
+DANE. (2022a). Empalme de series: GEIH 2005–GEIH 2018. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/Empalme_%20GEIH_%202005-2018.pdf
+DANE. (2022b). Nueva medición de la informalidad en la GEIH. Presentación técnica. https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/Nueva_medicion_informalidad.pdf
+DANE. (2023). Metodología general Gran Encuesta Integrada de Hogares (GEIH), versión 11. https://www.dane.gov.co/files/operaciones/GEIH/DSO-GEIH-MET-001-V11.pdf
+DANE. (2025a). Pobreza multidimensional 2024. Boletín técnico. https://www.dane.gov.co/files/operaciones/PM/bol-PMultidimensional-2024.pdf
+DANE. (2025b). Ocupación informal: julio–septiembre de 2025. Boletín técnico GEIH. https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-jul-sep2025.pdf
+DANE. (2025c). Gran Encuesta Integrada de Hogares: catálogo de microdatos 2025, variable P6430. https://microdatos.dane.gov.co/index.php/catalog/853/variable/F2/V111?name=P6430
+DANE. (2026). Ocupación informal: octubre–diciembre de 2025. Boletín técnico GEIH. https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-oct-dic2025.pdf
+Departamento Nacional de Planeación [DNP]. (2024). Mercado laboral urbano: resultados al I trimestre de 2024. Pasto. https://colaboracion.dnp.gov.co/CDT/Estudios%20Econmicos/Informe%20Mercado%20Laboral%20Urbano%20I%202024.pdf
+DNP. (2025). Mercado laboral urbano: resultados al II trimestre de 2025. Pasto. https://colaboracion.dnp.gov.co/CDT/Estudios%20Econmicos/Informe%20Mercado%20Laboral%20Urbano%20II%20t%202025.pdf
+Harris, J. R., & Todaro, M. P. (1970). Migration, unemployment and development: A two-sector analysis. The American Economic Review, 60(1), 126–142. https://ideas.repec.org/a/aea/aecrev/v60y1970i1p126-42.html
+Heckman, J. J. (1979). Sample selection bias as a specification error. Econometrica, 47(1), 153–162. https://doi.org/10.2307/1912352
+Maloney, W. F. (2004). Informality revisited. World Development, 32(7), 1159–1178. https://doi.org/10.1016/j.worlddev.2004.01.008
+Ohnsorge, F., & Yu, S. (Eds.). (2021). The long shadow of informality: Challenges and policies. World Bank. https://documents1.worldbank.org/curated/en/416941623441535708/pdf/The-Long-Shadow-of-Informality-Challenges-and-Policies.pdf
+Páez, P. N., & Jiménez, W. G. (2024). El mercado de trabajo y la pobreza en Colombia. Revista Republicana, (37), 19–46. https://doi.org/10.21017/Rev.Repub.1105
+Papke, L. E., & Wooldridge, J. M. (1996). Econometric methods for fractional response variables with an application to 401(k) plan participation rates. Journal of Applied Econometrics, 11(6), 619–632. https://doi.org/10.1002/(SICI)1099-1255(199611)11:6<619::AID-JAE418>3.0.CO;2-1
+Sánchez Torres, R. M., Manzano Murillo, L. D., & Maturana Cifuentes, L. A. (2022). Informalidad laboral, pobreza monetaria y multidimensional en Bogotá y el Área Metropolitana. Problemas del Desarrollo, 53(208), 31–63. https://doi.org/10.22201/iiec.20078951e.2022.208.69754
+Sotelo Forero, L., & Vallejo Zamudio, L. E. (2024). Impacto de los programas de transferencias monetarias sobre el mercado laboral y la pobreza en Colombia, 2013–2020. Revista Facultad de Ciencias Económicas: Investigación y Reflexión, 32(1), 81–102. https://doi.org/10.18359/rfce.7014
+Todaro, M. P. (1969). A model for labor migration and urban unemployment in less developed countries. The American Economic Review, 59(1), 138–148. https://ideas.repec.org/a/aea/aecrev/v59y1969i1p138-48.html
+Appendix A. Operational matrix of index indicators
+The following matrix summarizes the implemented specification. Variable names correspond to fields used in the integrated GEIH files. Wall, floor, and service categories were checked against GEIH dictionaries and DANE urban criteria, and the rule applied to each indicator is documented.
+Completeness rule: a household enters the calculation of H, A, and M₀ only if all eight indicators have valid classifications and the expansion factor is positive. This rule reduces the risk of treating unknown values as non-deprivations, but may introduce selection if nonresponse is non-random. The number of complete households is therefore reported, and comparisons with excluded households are recommended.
+Appendix B. Sensitivity of the identification cutoff
+Sensitivity is assessed using three values of k. Incidence H represents the weighted percentage of households exceeding the cutoff; A is the average deprivation intensity among identified households; M₀ is the product H×A. The table reports simple averages of monthly estimates and should not be interpreted as a direct calculation from a single annual sample.
+The difference between k=0.25 and k=1/3 is substantial: incidence ranges from approximately 6.68–15.88% to 0.51–1.45%. At k=0.40, incidence falls further. Accordingly, no single cutoff is presented as an unquestionable empirical truth. The choice should be supported by conceptual criteria and robustness analysis rather than by the convenience of obtaining a particular incidence level.
+Appendix C. Reproduction and validation protocol
+1. Create a GEIH_Pasto working directory and place the two consolidated ZIP files there: the old frame for 2016–2021 and the new frame for 2021–2025. In the analytical workflow, 2021 is taken exclusively from the old frame; all 2021 records from the new-frame ZIP are excluded. Do not rename or alter the internal structures.
+2. Run the integration pipeline. The code filters the urban area of Pasto and creates separate monthly household and person files. Review the monthly audit, counts, and keys before proceeding.
+3. Run the household-deprivation construction. Verify available months, complete households, positive expansion factors, and absence of duplicates. In 2020, the index is calculated for seven months only.
+4. Run the native labor-rate scripts by frame and the common age-15-and-over sensitivity series. The descriptive table uses each frame’s native WAP; model covariates use individuals aged 15 and over. External comparisons must use the same time window (calendar year or calendar/rolling quarter). Do not label custom simple monthly averages as official annual rates.
+5. Run the informality script separately for 2016–2021 (GEIH 2005 frame, 15th ICLS) and 2022–2025 (GEIH 2018 frame, 17th ICLS). Always exclude the new frame for 2021 and do not splice definitions. Review monthly coverage and the P6430 audit: positions 1, 3, and 8 follow the contributions route; 6 and 7 are unpaid workers; 4, 5, and 9 follow the self-employed or ‘other’ route. Also run the household informality model separately by frame and verify that it uses only months with acceptable classification coverage.
+6. Record Python and library versions, microdata download date, and code changes. The code and logs document the correction of the P6430 routing, construction of the household informality predictor, and inclusion of monthly fixed effects in the models. Preserve outputs and execution logs to ensure reproducibility and traceability.
+
+
+Year
+Participation rate (%)
+Employment rate (%)
+Unemployment rate (%)
+Months
+2016
+69.32
+62.75
+9.47
+12
+2017
+68.57
+62.00
+9.59
+12
+2018
+64.71
+58.91
+8.92
+12
+2019
+65.13
+58.23
+10.60
+12
+2020
+61.91
+51.41
+17.07
+12
+2021
+65.79
+56.87
+13.55
+12
+2022
+66.86
+58.86
+11.97
+12
+2023
+69.11
+61.67
+10.79
+12
+2024
+69.44
+61.79
+11.02
+12
+2025
+69.41
+62.84
+9.46
+12
+Year
+Frame
+Definition applied
+Informality (%)
+Valid months
+2016
+2005
+15th ICLS
+58.68
+12
+2017
+2005
+15th ICLS
+57.60
+12
+2018
+2005
+15th ICLS
+57.41
+12
+2019
+2005
+15th ICLS
+55.98
+12
+2020
+2005
+15th ICLS
+55.54
+10
+2021
+2005
+15th ICLS
+56.79
+8
+2022
+2018
+17th ICLS
+55.56
+12
+2023
+2018
+17th ICLS
+55.25
+12
+2024
+2018
+17th ICLS
+54.50
+12
+2025
+2018
+17th ICLS
+56.90
+12
+Year
+Months
+H (%)
+A (%)
+M₀ (%)
+2016
+12
+1.446
+39.32
+0.568
+2017
+12
+1.286
+38.55
+0.498
+2018
+12
+0.781
+38.36
+0.297
+2019
+12
+1.200
+38.20
+0.455
+2020
+7
+0.678
+38.69
+0.262
+2021
+12
+1.029
+35.20
+0.398
+2022
+12
+0.526
+32.50
+0.204
+2023
+12
+0.513
+34.80
+0.196
+2024
+12
+0.595
+34.96
+0.227
+2025
+12
+0.795
+38.67
+0.308
+Specification / variable
+Change evaluated
+Average marginal effect
+Pooled fractional logit (2016–2025): unemployed share
++10 pp
++0.260 pp in AF score
+Pooled fractional logit (2016–2025): employed share
++10 pp
+−0.056 pp in AF score
+Fractional logit, old frame (2016–2021): household informality share
++10 pp
++0.430 pp in AF score
+Fractional logit, new frame (2022–2025): household informality share
++10 pp
++0.443 pp in AF score
+Pooled binary Logit sensitivity at k=0.25: unemployment
++10 pp
++1.166 pp in estimated probability
+Dimension
+Indicator
+Variable(s)
+Operational rule
+Weight
+Education
+Illiteracy
+P6160; P6040
+Household deprived if at least one member aged 15 or over reports being unable to read and write; if eligible responses are missing, the household is incomplete.
+0.125
+Education
+School non-attendance
+P6170; P6040
+Household deprived if at least one member aged 6–16 does not attend school; if no eligible members exist, deprivation is not assigned.
+0.125
+Health
+No affiliation
+P6090
+Household deprived if at least one member is not affiliated; unknown codes or missing responses prevent indicator classification.
+0.250
+Housing
+Inadequate walls
+P4010
+Deprivation if wall material falls into categories 5, 6, 7, 8, or 9. Urban rule checked against DANE criteria; category 4 (wattle-and-daub) is not included.
+0.125
+Housing
+Inadequate floors
+P4020
+Deprivation if P4020=1 (earth or sand). Category checked against the GEIH dictionary.
+0.125
+Services
+No sewerage
+P4030S3
+Deprivation if P4030S3=2 (no sewerage). Code direction verified in the GEIH dictionary.
+0.0833
+Services
+No waste collection
+P4030S4
+Deprivation if P4030S4=2 (no waste collection). Code direction verified in the GEIH dictionary.
+0.0833
+Services
+No water supply
+P4030S5
+Deprivation if P4030S5=2 (no piped water supply). Code direction verified in the GEIH dictionary.
+0.0833
+Year
+k
+H (%)
+A (%)
+M₀ (%)
+2016
+0.250
+15.88
+26.29
+4.177
+2016
+0.333
+1.45
+39.32
+0.568
+2016
+0.400
+0.16
+32.06
+0.089
+2017
+0.250
+15.45
+26.14
+4.041
+2017
+0.333
+1.29
+38.55
+0.498
+2017
+0.400
+0.13
+24.67
+0.067
+2018
+0.250
+12.79
+25.82
+3.301
+2018
+0.333
+0.78
+38.36
+0.297
+2018
+0.400
+0.05
+12.15
+0.023
+2019
+0.250
+13.40
+26.18
+3.505
+2019
+0.333
+1.20
+38.20
+0.455
+2019
+0.400
+0.12
+20.58
+0.057
+2020
+0.250
+13.88
+25.67
+3.561
+2020
+0.333
+0.68
+38.69
+0.262
+2020
+0.400
+0.05
+23.21
+0.026
+2021
+0.250
+10.38
+26.34
+2.737
+2021
+0.333
+1.03
+35.20
+0.398
+2021
+0.400
+0.08
+13.48
+0.043
+2022
+0.250
+6.68
+26.06
+1.743
+2022
+0.333
+0.53
+32.50
+0.204
+2022
+0.400
+0.05
+21.88
+0.027
+2023
+0.250
+7.79
+25.87
+2.014
+2023
+0.333
+0.51
+34.80
+0.196
+2023
+0.400
+0.03
+8.68
+0.013
+2024
+0.250
+9.68
+25.85
+2.498
+2024
+0.333
+0.59
+34.96
+0.227
+2024
+0.400
+0.04
+12.50
+0.019
+2025
+0.250
+9.11
+26.20
+2.389
+2025
+0.333
+0.79
+38.67
+0.308
+2025
+0.400
+0.07
+22.92
+0.037
